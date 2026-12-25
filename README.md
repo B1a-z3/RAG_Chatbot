@@ -67,10 +67,13 @@ python eval/evaluate.py
 - **Explicit "I don't know" guardrail**: the prompt instructs the model to say so when retrieved context does not answer the question, instead of hallucinating.
 - **Per-query metrics**: every answer logs retrieved chunk scores, token count, and latency — surfaced in the UI so cost/performance tradeoffs are visible, not hidden.
 
-## Results (fill in after running eval)
+## Results
+
+Evaluated on 24 hand-written questions across 4 documents, running locally.
 
 | Metric | Value |
 |---|---|
-| Retrieval precision@3 | — |
-| Avg answer latency | — |
-| Avg cost per query | — |
+| Retrieval hit rate@3 | 91.67% (22/24) |
+| Answer keyword accuracy | 100% (24/24) |
+| Avg answer latency | 125.23s (local, laptop hardware) |
+| Avg cost per query | $0.00 (local inference) |
