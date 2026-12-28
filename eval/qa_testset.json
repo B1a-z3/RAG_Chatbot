@@ -1,17 +1,122 @@
 [
   {
-    "question": "What is the refund policy?",
-    "expected_source": "refund_policy.md",
-    "expected_answer_contains": "30 days"
+    "question": "What projects are listed on the resume?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "Double DQN"
   },
   {
-    "question": "How do I reset my password?",
-    "expected_source": "account_setup.md",
-    "expected_answer_contains": "reset link"
+    "question": "What was the GPA in the Master's in Data Science program?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "3.8"
   },
   {
-    "question": "What are the API rate limits?",
-    "expected_source": "api_reference.md",
-    "expected_answer_contains": "requests per minute"
+    "question": "Which university awarded the Bachelor's in Mechanical Engineering?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "Visvesvaraya Technological University"
+  },
+  {
+    "question": "How much did the Power Automate workflow reduce manual data entry time?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "95%"
+  },
+  {
+    "question": "What R score did the Ksat prediction models achieve?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "0.88"
+  },
+  {
+    "question": "How many hydraulic flow units did the rock-typing agent classify carbonate reservoirs into?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "8"
+  },
+  {
+    "question": "Which certifications are listed on the resume?",
+    "expected_source": "Resume_DA.pdf",
+    "expected_answer_contains": "Google Data Analytics"
+  },
+  {
+    "question": "Which security certifications back Twilio's risk-based security program for AI systems?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "PCI DSS"
+  },
+  {
+    "question": "Where can I find out whether Twilio uses customer data to train its AI models?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "AI Nutrition Labels"
+  },
+  {
+    "question": "Which email address should customers use to report suspected fraud to Twilio?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "fraud@twilio.com"
+  },
+  {
+    "question": "Which framework does Twilio's AI security review use to identify risks?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "OWASP Top 10"
+  },
+  {
+    "question": "What does Twilio's Predictive Personalization build from customer behavior?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "Golden Profile"
+  },
+  {
+    "question": "Which incident response standard does Twilio's incident response team follow?",
+    "expected_source": "Twilio AI FAQ.pdf",
+    "expected_answer_contains": "800-61"
+  },
+  {
+    "question": "Which cloud providers does Twilio use to store data?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "Google Cloud"
+  },
+  {
+    "question": "What encryption does Twilio use for data at rest?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "AES-256"
+  },
+  {
+    "question": "In which countries may Twilio store customer data?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "Ireland"
+  },
+  {
+    "question": "When does Twilio disclose data to law enforcement or government agencies?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "legally required"
+  },
+  {
+    "question": "How can customers access, update, or delete their personal data?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "Twilio Console"
+  },
+  {
+    "question": "Which tool lets SendGrid customers erase recipient data?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "Recipient Data Erasure API"
+  },
+  {
+    "question": "Which document applies when Twilio acts as a Data Controller?",
+    "expected_source": "Twilio Privacy FAQ.pdf",
+    "expected_answer_contains": "Privacy Notice"
+  },
+  {
+    "question": "Which Twilio products have quickstarts for getting started?",
+    "expected_source": "usage.md",
+    "expected_answer_contains": "Programmable SMS"
+  },
+  {
+    "question": "What should I use to authenticate Twilio client-side SDKs such as Voice, Chat, and Video?",
+    "expected_source": "usage.md",
+    "expected_answer_contains": "access tokens"
+  },
+  {
+    "question": "Which Go web framework does Twilio provide a development environment guide for?",
+    "expected_source": "usage.md",
+    "expected_answer_contains": "Gin"
+  },
+  {
+    "question": "What account should I start with when getting started with Twilio?",
+    "expected_source": "usage.md",
+    "expected_answer_contains": "trial account"
   }
 ]
